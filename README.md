@@ -1,19 +1,22 @@
 
-# hey, i'm upuli.
+<div align="center">
 
-Software Engineering undergraduate / .NET intern / Full Stack Developer
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=110&text=hey,%20i'm%20upuli.&fontSize=52&fontColor=FFFFFF&fontAlignY=55" alt="hey, i'm upuli." />
 
-I like building things, making them look good, and figuring out how they work.
+**Software Engineering Undergraduate / .NET Intern / Full Stack Developer**
 
-[LinkedIn](https://www.linkedin.com/in/upuli-kuruppu-15a50732a/) · [Portfolio](https://upulikuruppu.vercel.app/) · [Instagram](https://www.instagram.com/___upu____/)
+*a little bit of code, a little bit of design.*
 
-## a little about me
+<br/>
 
-I'm currently pursuing my BEng (Hons) in Software Engineering at the Informatics Institute of Technology (IIT) while working as an intern in .NET development.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-242424?style=flat-square&logo=linkedin&logoColor=FFFFFF)](https://www.linkedin.com/in/upuli-kuruppu-15a50732a/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-242424?style=flat-square&logo=vercel&logoColor=FFFFFF)](https://upulikuruppu.vercel.app/)
+[![Instagram](https://img.shields.io/badge/Instagram-242424?style=flat-square&logo=instagram&logoColor=FFFFFF)](https://www.instagram.com/___upu____/)
 
-I enjoy building full stack applications, designing clean and intuitive interfaces, and making sure everything actually works.
+</div>
 
-Apart from development, I'm also into UI/UX design, software testing and automation. I love exploring new technologies and experimenting with different ideas.
+---
+
 
 ## things i work with
 
