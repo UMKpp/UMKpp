@@ -34,7 +34,7 @@
 
 </div>
 
-## github activity
+## Github Activity
 
 <div align="center">
 
