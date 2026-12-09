@@ -18,7 +18,7 @@
 ---
 
 
-## things i work with
+## Things I work with
 
 <div align="center">
 
