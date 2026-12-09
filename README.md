@@ -17,6 +17,8 @@ Apart from development, I'm also into UI/UX design, software testing and automat
 
 ## things i work with
 
+<div align="center">
+
 | | |
 | :--- | :--- |
 | **Languages** | ![C#](https://img.shields.io/badge/C%23-242424?style=flat-square&logo=dotnet&logoColor=white) ![Python](https://img.shields.io/badge/Python-242424?style=flat-square&logo=python) ![Java](https://img.shields.io/badge/Java-242424?style=flat-square&logo=openjdk) ![JavaScript](https://img.shields.io/badge/JavaScript-242424?style=flat-square&logo=javascript) ![TypeScript](https://img.shields.io/badge/TypeScript-242424?style=flat-square&logo=typescript) |
@@ -26,6 +28,8 @@ Apart from development, I'm also into UI/UX design, software testing and automat
 | **Testing** | ![Playwright](https://img.shields.io/badge/Playwright-242424?style=flat-square) ![Jest](https://img.shields.io/badge/Jest-242424?style=flat-square&logo=jest) ![Vitest](https://img.shields.io/badge/Vitest-242424?style=flat-square&logo=vitest) |
 | **Tools** | ![Git](https://img.shields.io/badge/Git-242424?style=flat-square&logo=git) ![GitHub](https://img.shields.io/badge/GitHub-242424?style=flat-square&logo=github) ![Postman](https://img.shields.io/badge/Postman-242424?style=flat-square&logo=postman) ![VS Code](https://img.shields.io/badge/VS_Code-242424?style=flat-square) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-242424?style=flat-square&logo=intellijidea) ![Vercel](https://img.shields.io/badge/Vercel-242424?style=flat-square&logo=vercel) |
 | **Concepts** | ![REST API](https://img.shields.io/badge/REST_API-242424?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-242424?style=flat-square&logo=jsonwebtokens) ![OOP](https://img.shields.io/badge/OOP-242424?style=flat-square) |
+
+</div>
 
 ## github activity
 
