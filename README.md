@@ -14,9 +14,7 @@
 
 <div align="center">
 
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=UMKpp&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=UMKpp&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
 
 </div>
 
